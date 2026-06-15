@@ -1,0 +1,6 @@
+{
+  "name": "MasalaFlix Admin",
+  "description": "Admin Control Panel for MasalaFlix streaming platform - Manage movies, webseries, seasons, episodes, and view users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
